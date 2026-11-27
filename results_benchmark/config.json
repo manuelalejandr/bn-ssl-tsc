@@ -1,0 +1,79 @@
+{
+  "profile": "benchmark",
+  "datasets": [
+    "ECG200",
+    "ECG5000",
+    "NonInvasiveFetalECGThorax1",
+    "BasicMotions",
+    "Cricket",
+    "Epilepsy",
+    "ElectricDevices",
+    "FaceDetection",
+    "Heartbeat",
+    "NATOPS",
+    "PEMS-SF",
+    "ArrowHead",
+    "Chinatown",
+    "Coffee",
+    "Computers",
+    "Earthquakes",
+    "FordA",
+    "FordB",
+    "GunPoint",
+    "FaceAll",
+    "FaceFour",
+    "Fish",
+    "Herring",
+    "Lightning2",
+    "Lightning7",
+    "MedicalImages",
+    "Plane",
+    "Trace",
+    "TwoLeadECG",
+    "Wafer",
+    "Wine"
+  ],
+  "pairs": [],
+  "archs": [
+    "FCN",
+    "ResNet1D",
+    "InceptionTime"
+  ],
+  "ssl": [
+    "tnc",
+    "contrastive",
+    "none"
+  ],
+  "strategies": [
+    "BN-F",
+    "BN-U",
+    "BN-P",
+    "AdaBN",
+    "IN-Adapt",
+    "BN-LR"
+  ],
+  "none_all_strategies": false,
+  "labels": [
+    "5shot",
+    "10shot",
+    "full"
+  ],
+  "batch_sizes": [
+    64
+  ],
+  "seeds": [
+    42,
+    7
+  ],
+  "pretrain_epochs": 20,
+  "finetune_epochs": 20,
+  "patience": 10,
+  "pretrain_min_steps": 2000,
+  "finetune_min_steps": 1000,
+  "pretrain_seed": 0,
+  "es": "none",
+  "lr": 0.001,
+  "device": "auto",
+  "out": "results_benchmark",
+  "ckpt_dir": "checkpoints"
+}

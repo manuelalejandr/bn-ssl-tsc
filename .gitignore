@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+checkpoints/
+results/
+data_cache/
+.DS_Store
+*.zip
+*.log
+results_v1_subentrenado/
+*.zip
+*.log
+results_v1_subentrenado/
